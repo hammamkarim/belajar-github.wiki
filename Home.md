@@ -1,2 +1,2 @@
 Welcome to the belajar-github wiki!
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2F1000logos.net%2Fgithub-logo%2F&psig=AOvVaw3wilUXdq8PCYkxN0G6hnhV&ust=1692193486655000&source=images&cd=vfe&opi=89978449&ved=0CBAQjRxqFwoTCNjorY_m3oADFQAAAAAdAAAAABAE)
+![GitHub-logo](https://github.com/hammamkarim/belajar-github/assets/114963944/f2c0223e-3061-47c7-ab33-779637803a11)
